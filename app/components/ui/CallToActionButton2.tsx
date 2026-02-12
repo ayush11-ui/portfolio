@@ -59,9 +59,8 @@ export const CallToActionButton2 = () => {
   return (
     <a
       href="./resume.pdf"
-      target="_blank"
-      rel="noopener"
-      aria-label="View Resume PDF"
+      download="Ayush-Resume.pdf"
+      aria-label="Download Resume PDF"
     >
       <MotionButton
         initial="initial"
